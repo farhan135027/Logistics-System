@@ -1,0 +1,158 @@
+*
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body
+{
+    background-color:darkgreen;
+}
+
+a img
+{
+    margin-right: 5px;
+}
+
+button
+{
+    padding: 10px 20px;
+}
+
+button:hover
+{
+    cursor:pointer;
+}
+
+.center
+{
+    margin: auto;
+    width: fit-content;
+}
+
+.header
+{
+    background-color:greenyellow;
+    height: 100px;
+    padding: 10px;
+}
+
+.header img
+{
+    float: left;
+    height: 100px;
+}
+
+.header h1
+{
+    float: left;
+    margin-top: 30px;;
+}
+
+.leftcolumn
+{
+    background-color: greenyellow;
+    float: left;
+    margin-top: 10px;
+    width: 300px;
+}
+
+.leftcolumn a
+{
+    border-bottom: 1px solid darkgreen;
+    display: block;
+    text-align: center;
+    padding: 20px;
+    text-decoration: none;
+}
+
+.leftcolumn a:hover
+{
+    background-color:forestgreen;
+    color: white;
+}
+
+.rightcolumn
+{
+    background-color: greenyellow;
+    box-sizing: border-box;
+    float: right;
+    height: calc(100% - 132px);
+    margin-top: 10px;
+    overflow-y: scroll;
+    padding: 20px;
+    padding-bottom: 200px;
+    text-align: center;
+    width: calc(100% - 310px);
+}
+
+.rightcolumn p:not(.rightcolumn table p)
+{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.4);
+    margin-left: auto;
+    margin-right : auto;
+    padding: 10px;
+    width: fit-content;
+}
+
+.rightcolumn table, .rightcolumn th, .rightcolumn td
+{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.rightcolumn tr:nth-child(even)
+{
+    background-color: white;
+}
+
+.rightcolumn tr:nth-child(odd)
+{
+    background-color: whitesmoke;
+}
+
+.rightcolumn th
+{
+    background-color: forestgreen;
+    color: white;
+    padding: 10px;
+}
+
+.rightcolumn td
+{
+    text-align: center;
+    padding: 15px;
+}
+
+.rightcolumn td form, .rightcolumn .delivery form, .rightcolumn .rating form
+{
+    display: inline;
+    margin: 0;
+}
+
+.rightcolumn input[type="text"], .rightcolumn input[type="password"], .rightcolumn select, .rightcolumn textarea
+{
+    padding: 10px;
+}
+
+.rightcolumn .signup label, .rightcolumn .signup input, .rightcolumn .login label, .rightcolumn .login input
+{
+    display: block;
+}
+
+.rightcolumn .signup input[type="text"], .rightcolumn .signup input[type="password"], .rightcolumn .login input[type="text"], .rightcolumn .login input[type="password"]
+{
+    margin-bottom: 20px;
+    width: 400px;
+}
+
+.rightcolumn .delivery input[type="text"], .rightcolumn .delivery textarea, .rightcolumn .rating input[type="text"], .rightcolumn .rating textarea
+{
+    width: 500px;
+}
+
+.rightcolumn .delivery textarea
+{
+    resize: none;
+}
